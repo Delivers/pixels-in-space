@@ -63,3 +63,11 @@ docs/         Preparation and sources
 ## Requirements
 
 Windows PC with a dedicated GPU, **a second monitor**, vvvv 7.4 and a few NuGet packages. See [setup/INSTALL.md](setup/INSTALL.md).
+
+
+
+--- Do To ---
+
+Videogui hat issue mit softedge preview in tool
+Background hat auch Issues im preview tool
+Es gibt auch isses wenn man in einer Textur croped an meheren stellen im Tool.

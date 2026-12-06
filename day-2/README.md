@@ -14,6 +14,7 @@ Example files in `content/`. Play back the video in vvvv and map it.
 
 ## 0:55–1:30 Realtime content
 
+- BadMapper POV
 - Procedural shaders
 - Animation on the geometry
 - Audio-reactive
@@ -48,6 +49,10 @@ Practical tips: cable instead of Wi-Fi, a single switch, firewall rules, keep pa
 - Up to 4 GPUs per card, up to 8 GPUs / 32 displays per system
 - Professional RTX GPUs only
 - When you need it: blended surfaces, fast motion across edges, stereo, LED walls
+
+### Remoter
+
+### Boygroup sync
 
 ## 2:40–3:00 Outlook: Scalable
 

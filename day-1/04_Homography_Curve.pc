@@ -2,6 +2,7 @@
 <PublicChannels>
   <Channel Name="BackgroundColor" Type="RGBA [Color]" />
   <Channel Name="Cameras" Type="Spread [Collections]&lt;Entity [Stride.API.Engine]&gt;" />
+  <Channel Name="Init" Type="Boolean [Primitive]" />
   <Channel Name="Init2" Type="Boolean [Primitive]" />
   <Channel Name="IRendere" Type="Spread [Collections]&lt;IRenderer [Stride.API.Rendering]&gt;" />
   <Channel Name="Model" Type="Entity [Stride.API.Engine]" />
