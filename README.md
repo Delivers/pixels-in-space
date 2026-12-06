@@ -64,6 +64,7 @@ docs/         Preparation and sources
 
 Windows PC with a dedicated GPU, **a second monitor**, vvvv 7.4 and a few NuGet packages. See [setup/INSTALL.md](setup/INSTALL.md).
 
+<<<<<<< HEAD
 
 
 --- Do To ---
@@ -71,3 +72,10 @@ Windows PC with a dedicated GPU, **a second monitor**, vvvv 7.4 and a few NuGet 
 Videogui hat issue mit softedge preview in tool
 Background hat auch Issues im preview tool
 Es gibt auch isses wenn man in einer Textur croped an meheren stellen im Tool.
+=======
+## Notes Joreg
+
+Boygrouping
+Scalabe
+3D Point Editor + Gizmod
+>>>>>>> 3ac5fc45fd97e9f5a612578fb50cdfdcf34c0f09
