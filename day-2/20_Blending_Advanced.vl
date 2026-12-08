@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<Document xmlns:p="property" xmlns:r="reflection" Id="BoKsMAS2ELcPnE0b63Bli3" LanguageVersion="2025.7.4" Version="0.128">
+<Document xmlns:p="property" xmlns:r="reflection" Id="KHM7wIkzLH9QV7taVxoL9N" LanguageVersion="2025.7.4" Version="0.128">
   <NugetDependency Id="Fbh54vOcS7dLyXAzSDz2A0" Location="VL.CoreLib" Version="2025.7.4" />
   <Patch Id="CMh90VqzhkgOETpzyK3YiV">
     <Canvas Id="Ak0PtLottpwOLq2h7UtGyF" DefaultCategory="Main" CanvasType="FullCategory">
@@ -3107,7 +3107,7 @@
               <Pin Id="QpkDHoVMXsWPh6yLWs99ew" Name="Input 2" Kind="InputPin" />
               <Pin Id="LtlPWOQpYMMMe3Xt2GUhyz" Name="Output" Kind="OutputPin" />
             </Node>
-            <Pad Id="KvFbNfOadosLfJ3kNC7ryi" Comment="" Bounds="715,-210,35,15" ShowValueBox="true" isIOBox="true" Value="content\3DModel\Kabine_Wellen.glb">
+            <Pad Id="KvFbNfOadosLfJ3kNC7ryi" Comment="" Bounds="715,-210,308,23" ShowValueBox="true" isIOBox="true" Value="content\3DModel\Kabine_Wellen.glb">
               <p:TypeAnnotation LastCategoryFullName="Primitive" LastDependency="VL.CoreLib.vl">
                 <Choice Kind="TypeFlag" Name="String" />
               </p:TypeAnnotation>
@@ -17595,7 +17595,6 @@
                     <Pin Id="RKxNSjC5YMHPTcwO80uIb7" Name="Textures" Kind="InputPin" />
                     <Pin Id="LBCzPtPf0cdMSu2RwCBWAm" Name="Screens" Kind="InputPin" />
                     <Pin Id="U9ShCU5Mex9LwuWO2NGbKa" Name="Input Grids" Kind="InputPin" />
-                    <Pin Id="HctBdbzA8gLMlt5YbBvMum" Name="helper" Kind="InputPin" />
                     <Pin Id="KIi7kyP2Y7jLWxicd44TOz" Name="Output Grids" Kind="InputPin" />
                     <Pin Id="UYMVAjykYTrP2TwY4vSEGA" Name="GUIState" Kind="InputPin" />
                     <Pin Id="UDRfyaAGE0LQasccooycSE" Name="Softedge" Kind="OutputPin" />
@@ -17603,6 +17602,7 @@
                     <Pin Id="LLQzBEFobGWOjMBR3iEnCx" Name="Slices" Kind="OutputPin" />
                     <Pin Id="OTV0qny5HRTQLiQptOojFA" Name="screen" Kind="OutputPin" />
                     <Pin Id="I8unYhGytu8MFvqJeW8qz3" Name="Point/Transform" Kind="OutputPin" />
+                    <Pin Id="HctBdbzA8gLMlt5YbBvMum" Name="helper" Kind="InputPin" />
                   </Node>
                   <Pad Id="LUIAzkwVWNvLMPCkb5nYoT" SlotId="DXRUcT1JqpQPqJTqky6GSk" Bounds="1894,860">
                     <p:Value>

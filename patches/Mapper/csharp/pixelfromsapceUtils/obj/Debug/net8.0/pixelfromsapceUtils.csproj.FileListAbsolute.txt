@@ -1,0 +1,15 @@
+C:\Users\sw\Documents\_projects\2026\pixels-in-space\patches\Mapper\csharp\pixelfromsapceUtils\bin\Debug\net8.0\pixelfromsapceUtils.deps.json
+C:\Users\sw\Documents\_projects\2026\pixels-in-space\patches\Mapper\csharp\pixelfromsapceUtils\bin\Debug\net8.0\pixelfromsapceUtils.dll
+C:\Users\sw\Documents\_projects\2026\pixels-in-space\patches\Mapper\csharp\pixelfromsapceUtils\bin\Debug\net8.0\pixelfromsapceUtils.pdb
+C:\Users\sw\Documents\_projects\2026\pixels-in-space\patches\Mapper\csharp\pixelfromsapceUtils\bin\Debug\net8.0\pixelfromsapceUtils.xml
+C:\Users\sw\Documents\_projects\2026\pixels-in-space\patches\Mapper\csharp\pixelfromsapceUtils\obj\Debug\net8.0\pixelfromsapceUtils.csproj.AssemblyReference.cache
+C:\Users\sw\Documents\_projects\2026\pixels-in-space\patches\Mapper\csharp\pixelfromsapceUtils\obj\Debug\net8.0\pixelfromsapceUtils.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sw\Documents\_projects\2026\pixels-in-space\patches\Mapper\csharp\pixelfromsapceUtils\obj\Debug\net8.0\pixelfromsapceUtils.AssemblyInfoInputs.cache
+C:\Users\sw\Documents\_projects\2026\pixels-in-space\patches\Mapper\csharp\pixelfromsapceUtils\obj\Debug\net8.0\pixelfromsapceUtils.AssemblyInfo.cs
+C:\Users\sw\Documents\_projects\2026\pixels-in-space\patches\Mapper\csharp\pixelfromsapceUtils\obj\Debug\net8.0\pixelfromsapceUtils.csproj.CoreCompileInputs.cache
+C:\Users\sw\Documents\_projects\2026\pixels-in-space\patches\Mapper\csharp\pixelfromsapceUtils\obj\Debug\net8.0\pixelfromsapceUtils.sourcelink.json
+C:\Users\sw\Documents\_projects\2026\pixels-in-space\patches\Mapper\csharp\pixelfromsapceUtils\obj\Debug\net8.0\pixelfromsapceUtils.dll
+C:\Users\sw\Documents\_projects\2026\pixels-in-space\patches\Mapper\csharp\pixelfromsapceUtils\obj\Debug\net8.0\refint\pixelfromsapceUtils.dll
+C:\Users\sw\Documents\_projects\2026\pixels-in-space\patches\Mapper\csharp\pixelfromsapceUtils\obj\Debug\net8.0\pixelfromsapceUtils.xml
+C:\Users\sw\Documents\_projects\2026\pixels-in-space\patches\Mapper\csharp\pixelfromsapceUtils\obj\Debug\net8.0\pixelfromsapceUtils.pdb
+C:\Users\sw\Documents\_projects\2026\pixels-in-space\patches\Mapper\csharp\pixelfromsapceUtils\obj\Debug\net8.0\ref\pixelfromsapceUtils.dll

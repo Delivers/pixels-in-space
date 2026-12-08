@@ -1,0 +1,32 @@
+[Summary("Color of a texture projected from the spectator. Connect to the Emissive Map of a material.")]
+shader SpectatorProjectionColor_ShaderFX : ComputeColor, PositionStream4, NormalStream, Texturing
+{
+    cbuffer PerMaterial
+    {
+        stage float4x4 SpectatorView;
+        stage float4x4 SpectatorProjection;
+        stage float3 SpectatorPosition;
+    }
+
+    rgroup PerMaterial
+    {
+        stage Texture2D SpectatorTexture;
+    }
+
+    override float4 Compute()
+    {
+        float3 posW = streams.PositionWS.xyz;
+
+        // where is this point in the image of the spectator?
+        float4 p = mul(mul(float4(posW, 1), SpectatorView), SpectatorProjection);
+        float3 ndc = p.xyz / p.w;
+        float2 uv = ndc.xy * float2(0.5, -0.5) + 0.5;
+        float3 col = SpectatorTexture.SampleLevel(LinearSampler, uv, 0).rgb;
+
+        // inside the frustum and facing the spectator?
+        bool inside = p.w > 0 && abs(ndc.x) < 1 && abs(ndc.y) < 1 && ndc.z > 0 && ndc.z < 1;
+        bool facing = dot(posW - SpectatorPosition, streams.normalWS) < 0;
+
+        return float4((inside && facing) ? col : float3(0, 0, 0), 1);
+    }
+};

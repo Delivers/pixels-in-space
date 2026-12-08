@@ -13,6 +13,12 @@
   <Channel Name="rotate" Type="Spread [Collections]&lt;Vector3 [3D]&gt;" />
   <Channel Name="ShowHelp" Type="Boolean [Primitive]" />
   <Channel Name="ShowSoftEdge" Type="Boolean [Primitive]" />
+  <Channel Name="ShowSpectator" Type="Boolean [Primitive]" />
+  <Channel Name="SpectatorAspektRatio" Type="Float32 [Primitive]" />
+  <Channel Name="SpectatorFOV" Type="Float32 [Primitive]" />
+  <Channel Name="SpectatorPos" Type="Vector3 [3D]" />
+  <Channel Name="SpectatorRotate" Type="Vector3 [3D]" />
   <Channel Name="target" Type="Spread [Collections]&lt;Vector3 [3D]&gt;" />
   <Channel Name="ThrowRatio" Type="Spread [Collections]&lt;Float32 [Primitive]&gt;" />
+  <Channel Name="VisualStudioEnable" Type="Boolean [Primitive]" />
 </PublicChannels>

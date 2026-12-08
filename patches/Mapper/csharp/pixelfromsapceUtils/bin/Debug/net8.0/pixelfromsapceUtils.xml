@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>pixelfromsapceUtils</name>
+    </assembly>
+    <members>
+        <member name="M:Main.EntityDebug.EntityInfo(Stride.Engine.Entity)">
+            <summary>Lists an entity with its children, components, meshes and materials as text.</summary>
+        </member>
+    </members>
+</doc>
