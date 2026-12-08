@@ -23859,6 +23859,5 @@
   <DocumentDependency Id="FSBGI4uQhecN4UlC441bUv" Location="./vl/VL.GuiState.vl" />
   <DocumentDependency Id="U5VxyUHOw54MvJoS0Xli6M" Location="./vl/VL.Mapper.Screen.vl" />
   <DocumentDependency Id="BSowWIKjt32M2EeDYcbWjC" Location="./vl/VL.Mapper.Warp.vl" />
-  <ProjectDependency Location="./csharp/pixelfromsapceUtils/pixelfromsapceUtils.csproj" />
   <PlatformDependency Id="NO6hwWSZ86xNM5To2ENseK" Location="Stride.Graphics.dll" />
 </Document>

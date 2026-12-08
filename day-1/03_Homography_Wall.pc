@@ -11,6 +11,7 @@
   <Channel Name="Resolution" Type="Spread [Collections]&lt;Spread [Collections]&lt;Integer32 [Primitive]&gt;&gt;" />
   <Channel Name="ResolutionScreens" Type="Spread [Collections]&lt;Int2 [Primitive]&gt;" />
   <Channel Name="rotate" Type="Spread [Collections]&lt;Vector3 [3D]&gt;" />
+  <Channel Name="ScreenSelected" Type="Integer32 [Primitive]" />
   <Channel Name="ShowHelp" Type="Boolean [Primitive]" />
   <Channel Name="ShowSoftEdge" Type="Boolean [Primitive]" />
   <Channel Name="ShowSpectator" Type="Boolean [Primitive]" />
