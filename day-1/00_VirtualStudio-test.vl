@@ -564,5 +564,4 @@
   <NugetDependency Id="E2KzXbqU0CUMt0SAnotPVN" Location="VL.Skia" Version="2025.7.4" />
   <NugetDependency Id="H9hnCkIJ0sVLsblBLt3P3C" Location="VL.PolyTools" Version="1.4.0" />
   <NugetDependency Id="FJ64DGd8Yk5QH2QwlJUxFP" Location="VL.Stride.TextureFX" Version="2025.7.4" />
-  <DocumentDependency Id="MVsrWGiwCzGPQLGFUWqc0n" Location="../patches/Mapper/pixelfromsapce.vl" />
 </Document>
