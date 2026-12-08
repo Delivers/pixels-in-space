@@ -23844,7 +23844,6 @@
   </Patch>
   <NugetDependency Id="UqpxgDPMaqJLPiKtPvfULP" Location="VL.Stride" Version="2025.7.4" />
   <NugetDependency Id="JyMNNu9kbRVN7m6W8DTZNN" Location="VL.Skia" Version="2025.7.4" />
-  <NugetDependency Id="VlETszFYrtLLw45nsISt6a" Location="VL.PolyTools" Version="1.4.0" />
   <NugetDependency Id="NDiBO2WnMj4MOFFWqZK77G" Location="VL.Stride.TextureFX" Version="2025.7.4" />
   <NugetDependency Id="AiizQosODamPeHWRUDrxBG" Location="VL.ImGui" Version="2025.7.4" />
   <NugetDependency Id="LTQeLInHAZ7MaOPSQo4yqn" Location="VL.ImGui.Skia" Version="2025.7.4" />
@@ -23860,4 +23859,5 @@
   <DocumentDependency Id="U5VxyUHOw54MvJoS0Xli6M" Location="./vl/VL.Mapper.Screen.vl" />
   <DocumentDependency Id="BSowWIKjt32M2EeDYcbWjC" Location="./vl/VL.Mapper.Warp.vl" />
   <PlatformDependency Id="NO6hwWSZ86xNM5To2ENseK" Location="Stride.Graphics.dll" />
+  <NugetDependency Id="HTcHodrx6JtNsgoo1EsXln" Location="VL.PolyTools" Version="1.4.0" />
 </Document>
